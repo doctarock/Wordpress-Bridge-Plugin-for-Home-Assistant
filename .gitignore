@@ -1,0 +1,101 @@
+# Operating System & IDE
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+.env.local
+.env.*.local
+
+# Node.js & npm
+node_modules/
+npm-debug.log
+npm-debug.log.*
+yarn-debug.log
+yarn-error.log
+.pnpm-debug.log
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+dist/
+build/
+
+# WordPress
+wp-config.php
+wp-content/plugins/*/node_modules/
+wp-content/plugins/*/.env*
+wp-content/plugins/*/settings.json
+wp-content/plugins/*/config.json
+!wp-content/plugins/nova-site-bridge/
+
+# Secrets & Credentials
+.env
+.env.*.local
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_rsa.pub
+secrets.json
+secrets.*.json
+.aws/credentials
+.aws/config
+~/.ssh/
+credentials
+
+# Sensitive Configuration
+config.local.js
+config.local.json
+settings.local.js
+settings.local.json
+database.yml
+database.json
+
+# Logs & Debug
+logs/
+*.log
+*.log.*
+debug.log
+error.log
+access.log
+.debug/
+
+# Temporary Files
+*.tmp
+*.bak
+*.backup
+*.swp
+.DS_Store
+Thumbs.db
+.cache/
+tmp/
+temp/
+.temp/
+
+# OS-specific
+desktop.ini
+.directory
+.Spotlight-V100
+.Trashes
+
+# Development
+.env.test
+.env.development
+test-results/
+coverage/
+.nyc_output/
+
+# Keep plugin structure intact
+!wordpress-plugin/
+!wordpress-plugin/nova-site-bridge/
+!wordpress-plugin/nova-site-bridge/**
+
+# WordPress Plugin Specific
+wordpress-plugin/nova-site-bridge/debug.log
